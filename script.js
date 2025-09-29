@@ -1,4 +1,4 @@
-const API_KEY = '';
+const API_KEY = 'e96d78e275d57f80529c92668597cfe9';
 const BASE_URL = 'https://api.themoviedb.org/3';
 const IMG_URL = 'https://image.tmdb.org/t/p/w500';
 const VIDLINK_BASE = 'https://vidlink.pro/movie/';
@@ -98,4 +98,5 @@ document.addEventListener('keydown', (e) => {
 });
 
 // Chargement initial
+
 fetchMovies('popular');
